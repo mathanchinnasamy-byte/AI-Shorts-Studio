@@ -1,0 +1,11 @@
+.env
+
+output/
+audio/
+videos/
+captions/
+temp/
+thumbnails/
+
+__pycache__/
+*.pyc
